@@ -479,3 +479,19 @@ a {
         font-size: 140px;
     }
 }
+.whatsapp-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 14px 24px;
+    border-radius: 10px;
+    background: #25D366;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.whatsapp-button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
