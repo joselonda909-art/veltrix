@@ -565,11 +565,14 @@ a {
 }
 
 /* MELHORIAS DO PORTFÓLIO VELTRIX */
-
 .portfolio .service-card {
-    padding: 0;
+    padding: 0 0 15px;
     overflow: hidden;
     text-align: left;
+    display: flex;
+    flex-direction: column;
+    min-height: 450px;
+}
 }
 
 .portfolio .portfolio-image {
