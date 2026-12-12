@@ -598,6 +598,8 @@ a {
 .portfolio .service-card p {
     padding: 0 20px 15px;
     line-height: 1.7;
+    flex-grow: 1;
+}
 }
 
 .portfolio-button {
