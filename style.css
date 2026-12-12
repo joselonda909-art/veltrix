@@ -492,7 +492,7 @@ a {
 }
 
 .whatsapp-button:hover {
-    transform: translateY(-2px);
+   transform: translateY(-2px);
     opacity: 0.9;
 }
 .btn {
@@ -561,5 +561,54 @@ a {
 
 .portfolio-button:hover {
     background: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+/* MELHORIAS DO PORTFÓLIO VELTRIX */
+
+.portfolio .service-card {
+    padding: 0;
+    overflow: hidden;
+    text-align: left;
+}
+
+.portfolio .portfolio-image {
+    display: block;
+    width: 100%;
+    height: 210px;
+    min-height: 0;
+    padding: 0;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.portfolio .service-icon {
+    margin: 20px 20px 10px;
+}
+
+.portfolio .service-card h3 {
+    padding: 10px 20px;
+    color: var(--cyan);
+}
+
+.portfolio .service-card p {
+    padding: 0 20px 15px;
+    line-height: 1.7;
+}
+
+.portfolio-button {
+    display: inline-block;
+    margin: 0 20px 25px;
+    padding: 11px 22px;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.portfolio-button:hover {
+    background: var(--cyan);
     transform: translateY(-3px);
 }
