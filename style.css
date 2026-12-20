@@ -618,3 +618,106 @@ a {
     background: var(--cyan);
     transform: translateY(-3px);
 }
+
+/* =================================
+   VELTRIX - PAGINA DE PRECOS
+================================= */
+
+.pagina-precos {
+    background: #080d19;
+    color: #ffffff;
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.pagina-precos header {
+    text-align: center;
+    padding: 45px 20px;
+    background: linear-gradient(135deg, #101a35, #17245a);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.pagina-precos header h1 {
+    font-size: 38px;
+    color: #168cff;
+    letter-spacing: 3px;
+}
+
+.pagina-precos main {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.pagina-precos main h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.pagina-precos main > p {
+    color: #a8b4d0;
+    margin-bottom: 40px;
+}
+
+.pagina-precos main > section {
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+    min-height: 190px;
+    margin: 12px;
+    padding: 30px 20px;
+    background: linear-gradient(145deg, #121d38, #10172a);
+    border: 1px solid rgba(22,140,255,0.3);
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.pagina-precos main > section:hover {
+    transform: translateY(-8px);
+    border-color: #168cff;
+    box-shadow: 0 10px 35px rgba(22,140,255,0.2);
+}
+
+.pagina-precos main > section h3 {
+    color: #168cff;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.pagina-precos main > section p {
+    color: #c2cce0;
+    margin-bottom: 20px;
+}
+
+.pagina-precos main > section strong {
+    color: #8b7cff;
+    font-size: 17px;
+}
+
+.pagina-precos main > a {
+    display: inline-block;
+    margin: 15px 8px;
+    padding: 15px 25px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #168cff, #7655ff);
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.pagina-precos main > a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(22,140,255,0.3);
+}
+
+@media (max-width: 650px) {
+    .pagina-precos main > section {
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    .pagina-precos main h2 {
+        font-size: 26px;
+    }
+}
