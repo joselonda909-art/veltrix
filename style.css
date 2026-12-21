@@ -721,3 +721,75 @@ a {
         font-size: 26px;
     }
 }
+
+/* FORMULÁRIO DE ORÇAMENTO VELTRIX */
+
+.orcamento-section {
+    padding: 70px 20px;
+    background: #080f1f;
+    color: #ffffff;
+}
+
+.orcamento-section .container {
+    max-width: 650px;
+    margin: auto;
+}
+
+.orcamento-section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.orcamento-section p {
+    text-align: center;
+    color: #aab8d0;
+    margin-bottom: 30px;
+}
+
+#orcamento-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#orcamento-form label {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+#orcamento-form input,
+#orcamento-form select,
+#orcamento-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #263957;
+    border-radius: 8px;
+    background: #111d33;
+    color: #ffffff;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#orcamento-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#orcamento-form button {
+    margin-top: 15px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #087cf5, #7045ff);
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#orcamento-form button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
