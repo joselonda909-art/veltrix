@@ -793,3 +793,97 @@ a {
     opacity: 0.85;
     transform: translateY(-2px);
 }
+
+/* PAINEL DE GESTÃO VELTRIX */
+
+.painel-header {
+    background: #080f1f;
+    padding: 25px 8%;
+    border-bottom: 1px solid #263957;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.painel-header h1 {
+    color: #ffffff;
+    font-size: 28px;
+}
+
+.painel-header h1 span {
+    color: #1685ff;
+}
+
+.painel-header p {
+    color: #aab8d0;
+}
+
+.painel-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+    color: #ffffff;
+}
+
+.painel-container > h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.painel-container > p {
+    color: #aab8d0;
+    margin-bottom: 35px;
+}
+
+.painel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.painel-card {
+    background: #111d33;
+    border: 1px solid #263957;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.painel-card h3 {
+    color: #aab8d0;
+    font-size: 17px;
+}
+
+.painel-card p {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.painel-card span {
+    color: #1685ff;
+    font-size: 13px;
+}
+
+.painel-atividade {
+    margin-top: 35px;
+    padding: 25px;
+    background: #111d33;
+    border: 1px solid #263957;
+    border-radius: 14px;
+}
+
+.painel-atividade p {
+    color: #aab8d0;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .painel-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .painel-header {
+        padding: 20px;
+    }
+}
