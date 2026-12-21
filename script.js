@@ -29,7 +29,7 @@ function enviarOrcamento(event) {
     const servico = document.getElementById("servico").value;
     const descricao = document.getElementById("descricao").value;
 
-    const numero = "244924924733";
+    const numero = "244924127330";
 
     const mensagem =
         "NOVO PEDIDO DE ORÇAMENTO - VELTRIX\n\n" +
